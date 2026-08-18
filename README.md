@@ -1,11 +1,10 @@
 CopyPlus - это легковесная, стильная и быстрая утилита для Windows, которая помогает в работе с шаблонными текстами. Программа вызывается быстрыми клавишами. Плавающая панель с наборами слов и фраз появляется поверх любого окна (Word, браузер, мессенджеры, IDE), позволяя вставлять склонённые фразы в два клика. Формируйте слова или фразы в словари, сохраняйте их для повторного использования. Настраивайте словари и UI под себя, при жеании редактируйте их в любом текстовом редакторе, используйте (Alt+F1, 1-8, Space). Если программа нужна для разных задач и словараей оказалось мало - сделайте копию прграммы и добавьте в неё другие словари. Например, можно создать отдельную копию для работы с нейросетями и разместить в словарях нужные промпты для ускорерия набора текста.
 <br><br>
-<img width="109" height="20" alt="image" src="https://github.com/user-attachments/assets/d2c7121f-9386-434b-aa85-80d730a571ac" />
-<img width="87" height="20" alt="image" src="https://github.com/user-attachments/assets/b4cefd66-831d-46dd-b455-5864d135c59b" />
-<img width="116" height="20" alt="image" src="https://github.com/user-attachments/assets/d2f9d9e3-599c-4216-9b3f-e4eda44907aa" />
-<img width="82" height="20" alt="image" src="https://github.com/user-attachments/assets/d387f599-1797-42f9-8fb5-88852dd3cd2d" />
+
+<img width="1200" height="783" alt="image" src="https://github.com/user-attachments/assets/d332e833-d57e-4c05-83e7-ad2054ee42a3" />
+
 <br><br>
-<img width="1303" height="1226" alt="CopyPlus UI" src="https://github.com/user-attachments/assets/bb61bc59-bef4-4a71-a026-05d964b3a3f0" />
+
 <br><br>
 ✨ Ключевые особенности<br>
 🛠️ Программа состоит из двух основных частей - редактор настроек и непосредственно меню с кнопками для выбора слов или фраз.
