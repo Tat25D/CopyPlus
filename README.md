@@ -3,8 +3,10 @@ CopyPlus - это легковесная, стильная и быстрая у�
 <img width="1200" height="783" alt="image" src="https://github.com/user-attachments/assets/d332e833-d57e-4c05-83e7-ad2054ee42a3" />
 <br>
 <img width="1193" height="781" alt="image" src="https://github.com/user-attachments/assets/9c8dbd6c-0169-4869-a673-fd4cf650e6fd" />
+Настройки программы позволяют создавать словари с большим количеством слов, придавать нужный вид словам и кнопкам и многое другое.
 <br>
-
+<img width="448" height="314" alt="image" src="https://github.com/user-attachments/assets/1d001945-a5e9-4aeb-8544-cb47beedd31e" />
+Alt+F1 или другое назначенное сочетание клавиш вызывает интерфейс для выбора нужного слова из словаря в нужном виде.
 <br><br>
 ✨ Ключевые особенности<br>
 🛠️ Программа состоит из двух основных частей - редактор настроек и непосредственно меню с кнопками для выбора слов или фраз.
